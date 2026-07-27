@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7989310624986531957
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 18987722835687173, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_Name
+      value: Gem - Red Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 1672892492945984827, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.x
+      value: 0.85333335
+      objectReference: {fileID: 0}
+    - target: {fileID: 1672892492945984827, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.y
+      value: 0.85333335
+      objectReference: {fileID: 0}
+    - target: {fileID: 1672892492945984827, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 0.85333335
+      objectReference: {fileID: 0}
+    - target: {fileID: 1672892492945984827, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 0.85333335
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861232083570361365, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861232083570361365, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861232083570361365, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861232083570361365, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861232083570361365, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861232083570361365, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861232083570361365, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861232083570361365, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861232083570361365, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2861232083570361365, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3601705203697971402, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: type
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3601705203697971402, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: destroyEffect
+      value: 
+      objectReference: {fileID: 9013389359619019377, guid: 7ec7b7e3622354101bc2c61b3a3f2de1, type: 3}
+    - target: {fileID: 3663914308537618727, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_Size.x
+      value: 0.85333335
+      objectReference: {fileID: 0}
+    - target: {fileID: 3663914308537618727, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_Size.y
+      value: 0.85333335
+      objectReference: {fileID: 0}
+    - target: {fileID: 3663914308537618727, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 378e36ef0decd427fa8e5e2193d7cf9a, type: 3}
+    - target: {fileID: 3663914308537618727, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7277c20f2fa9b4c79b5289f986bea169, type: 3}
