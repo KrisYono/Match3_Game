@@ -1,31 +1,35 @@
-# Unity Match-3 Game
+# Match3 Game
 
-A Unity learning project implementing the core systems of a match-3 puzzle game.
+Unity learning project that implements the core loop of a match-3 puzzle game in C#.
+
+## My role
+
+Gameplay programming — board generation, swap / match logic, rounds & score, and UI wiring. Built as a structured learning project (course art omitted).
 
 ## Highlights
 
-- Grid and board generation
+- Grid / board generation
 - Gem selection and swapping
 - Match detection
 - Round and score management
-- Gameplay UI
+- Gameplay UI (TextMesh Pro)
 
 ## Technology
 
-- Unity 2022.3.9f1
+- Unity **2022.3.9f1**
 - C#
 - TextMesh Pro
 
 ## Open the project
 
-1. Install Unity Hub and Unity `2022.3.9f1`.
-2. Clone this repository and add it in Unity Hub.
-3. Open a scene from `Assets/Scenes`.
+1. Install Unity Hub + Unity `2022.3.9f1`.
+2. Clone and add the folder in Unity Hub.
+3. Open a scene under `Assets/Scenes`.
 
 ## Omitted assets
 
-Course-provided Udemy artwork and audio were intentionally excluded because their public redistribution terms were not verified. Replace missing visual and audio references with assets you are licensed to distribute.
+Course-provided Udemy artwork and audio were excluded (redistribution terms unverified). Replace missing references with assets you are licensed to use.
 
-## Project status
+## Status
 
-Archived educational project. The repository focuses on the gameplay code and Unity project structure.
+Archived educational project focused on gameplay code and project structure.
